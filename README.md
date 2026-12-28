@@ -1,4 +1,4 @@
-# Every jutsu has a weakness
+# Every jutsu has its weakness
 
 An anime fighting game for two people, each on their own laptop.
 
